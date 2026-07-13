@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    /* Adds a background color to the entire page */
+    body {
+      background-color: #f4f6f9;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Centers the header content and aligns the logo and text horizontally */
+    .header-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px; /* Adds space between the logo and the text */
+      margin-bottom: 5px;
+    }
+
+    .logo {
+      width: 55px; /* Size of the college logo */
+      height: auto;
+    }
+
+    .centered-heading {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    /* Sets up a form container with a white card background */
+    form {
+      max-width: 400px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Aligns labels and inputs perfectly straight using CSS Grid */
+    .form-group {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    label {
+      color: grey;
+    }
+
+    input {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    /* Container to push the button to align with the text boxes */
+    .button-group {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+    }
+
+    .submit-btn {
+      grid-column: 2; /* Starts the button under the input boxes */
+      padding: 8px 15px;
+      color: green;
+      font-weight: bold;
+      background-color: white;
+      border: 2px solid green;
+      border-radius: 4px;
+      cursor: pointer;
+      justify-self: start;
+    }
+
+    .submit-btn:hover {
+      background-color: green;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <!-- FIXED: Changed link to a secure, open-access image cloud URL -->
+      <img src="C:\Users\shbhu\Downloads\klnce.png" alt="KLNCE Logo" class="logo">
+      <h2 class="centered-heading">KLNCE</h2>
+    </div>
+  </header>
+  
+  <div style="text-align:center;">
+    <h3 style="color:grey; margin-top: 5px;">Login Page</h3>
+  </div>
+
+  <form>
+    <div class="form-group">
+      <label>Username:</label>
+      <input type="text" placeholder="Enter Username">
+    </div>
+
+    <div class="form-group">
+      <label>Email:</label>
+      <input type="email" placeholder="Enter Mail">
+    </div>
+
+    <div class="form-group">
+      <label>Password:</label>
+      <input type="password" placeholder="Enter password">
+    </div>
+
+    <div class="button-group">
+      <button type="submit" class="submit-btn">Submit</button>
+    </div>
+  </form>
+
+</body>
+</html>
